@@ -1,0 +1,24 @@
+{
+  "nodes": [
+    {
+      "id": "subscription",
+      "label": "Azure Subscription",
+      "subtitle": "Azure Account",
+      "icon": "/icons/azure/azure.png"
+    },
+    {
+      "id": "resource_group",
+      "label": "Resource Group",
+      "subtitle": "rg-terraform-demo",
+      "icon": "/icons/azure/management/resource-group.png"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "subscription",
+      "target": "resource_group",
+      "label": "contains"
+    }
+  ]
+}
